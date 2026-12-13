@@ -38,3 +38,38 @@ header img{
     font-size: 20px;
     text-transform: uppercase;
 }
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    padding-left: 100px;
+    height: 80vh;
+    background-color: var(--color-black);
+    background-image: url("../assets/images/fundo.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right center;
+}
+
+h1{
+    color: var(--color-white);
+    font-size: 75px;
+    text-transform: uppercase;
+    font-family: var(--font-title);
+    width: 450px;
+    line-height: 72px;
+    font-weight: 400;
+}
+
+.btnPrimary{
+    color: var(--color-white);
+    background: linear-gradient(90deg, var(--color-orange900), var(--color-yellow));
+    text-decoration: none;
+    font-family: var(--font-title);
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 8px 30px;
+    border-radius: 50px;
+}
