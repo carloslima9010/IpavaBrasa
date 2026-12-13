@@ -1,0 +1,40 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-black);
+    padding: 15px 0;
+}
+
+header img{
+    width: 110px;
+    border-radius: 50%;
+    filter: brightness(1.2);
+}
+
+.menu{
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.menu li a{
+    color: var(--color-white);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: var(--font-title);
+    font-size: 20px;
+}
+
+.btnlogin{
+    color: var(--color-white);
+    background: linear-gradient(90deg, var(--color-orange900), var(--color-yellow));
+    font-family: var(--font-title);
+    padding: 8px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 20px;
+    text-transform: uppercase;
+}

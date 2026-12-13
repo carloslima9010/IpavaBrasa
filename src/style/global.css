@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-orange900: #E65100;
+    --color-orange500: #F57C00;
+    --color-orange400: #FF8F00;
+    --color-yellow: #FFB300;
+    --color-white: #FFFFFF;
+    --color-dark: #1E1E1E;
+    --color-black: #0A0A0A;
+
+    --font-title: "Bebas Neue", sans-serif;
+    --font-body: "Inter", sans-serif;
+}
+
+.text-highlight{
+    color: var(--color-orange500);
+}
